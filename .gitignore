@@ -1,0 +1,4 @@
+/terraform-provider-authika
+.terraform/
+*.tfstate*
+*.tfplan
